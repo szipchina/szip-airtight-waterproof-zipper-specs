@@ -21,6 +21,23 @@ Designed for product engineers, technical textile designers, and B2B OEM sourcin
 
 ---
 
+## Water Resistant Zippers vs. Water Repellent Zippers vs. IPX8 Waterproof Zippers (IEC 60529)
+
+![SZIP Polyether-TPU Water Resistant Zippers — Coated Side vs. Coil Side](https://szip-zipper.com/wp-content/uploads/2026/12/wr_tpu_nylon_colorful_orange_blue_white_bg.jpg)
+
+| Protection Class | Zipper Architecture | SZIP Series | Key OEM Specifications |
+| :--- | :--- | :--- | :--- |
+| **IPX4–IPX6** (Rain & Splash) | Polyether-TPU **Water Resistant Zippers** & **Water Repellent Zippers** (Nylon Reverse-Coil & POM Molded Teeth) | **SZIP #3–#10 WR Series** | `#3` (2.7 cm / 4.15 mm), `#5` (3.2 cm / 6.45 mm), `#8` (3.5 cm / 7.0 mm), `#10` (4.0 cm / 10.0 mm); 4 hydrolysis-resistant TPU finishes; 6 end configs; reinforced zinc-alloy sliders; 20+ Pantone colors (YKK AquaGuard® & TIZIP WaterSeal OEM alternative) |
+| **IPX7–IPX8** (Submersible 20 kPa) | RF/HF Weldable TPU **Waterproof Zippers** | **SZIP Easyproof®** | `20 kPa` (`200 mbar`), `25 / 32 / 40 mm` matte-TPU tape widths; soft coolers & submersible dry bags |
+| **IPX8 Gastight** (>=80 kPa) | High-Pressure Airtight **Waterproof Zippers** | **SZIP Plasticproof® #10** | `>=80 kPa`, `>=2,000 cycles`; marine stainless steel OR **100% saltwater-proof all-resin non-magnetic slider** |
+| **IPX8 Heavy Gastight** (30–100+ kPa) | Metal-Teeth Elastomer **Waterproof Zippers** | **SZIP Metalproof® #8** | CR rubber `>=100 kPa` OR direct RF-weldable PU `>=30 kPa` (`140+ cm` pharma isolators & CBRN suits) |
+
+- **Full OEM Engineering Guide:** [Water Resistant Zippers vs. IPX7/IPX8 Waterproof Zippers](https://szip-zipper.com/water-resistant-vs-ipx7-ipx8-waterproof-zippers-oem-guide.html)
+- **IEC 60529 Visual Chart:** [IPX1 to IPX8 Waterproof Zipper Rating Guide](https://szip-zipper.com/ipx1-to-ipx8-waterproof-zipper-rating-guide.html)
+- **Saltwater All-Resin Guide:** [Saltwater-Proof All-Resin Waterproof Zippers](https://szip-zipper.com/saltwater-proof-zipper-fishing-waders-tactical-duffels-guide.html)
+
+---
+
 ## 2. OEM Engineering Selection & Cross-Reference Guides
 
 - **TIZIP Cross-Reference (`MasterSeal` / `SuperSeal` / `WaterSeal`):** [SZIP vs. TIZIP OEM Comparison](https://szip-zipper.com/szip-vs-tizip-airtight-waterproof-zipper-oem-comparison.html)
