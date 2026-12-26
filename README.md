@@ -6,9 +6,9 @@
 [![ISO 9001](https://img.shields.io/badge/Quality-ISO%209001%20Since%201999-2EA44F?style=flat-square)](https://szip-zipper.com/products)
 [![US Patent](https://img.shields.io/badge/US%20Patent-USD10130149B1-orange?style=flat-square)](https://szip-zipper.com/products)
 
-Open engineering reference repository published by **Dongtai SZIP Science & Technology Co., Limited** (`SZIP Zipper`, ISO 9001 source manufacturer since 1999; US Patent `USD10130149B1` & EU Patented).
+Open engineering reference repository published by **Dongtai SZIP Science & Technology Co., Limited** ([SZIP Waterproof Zipper Manufacturer](https://szip-zipper.com/), ISO 9001 source factory since 1999; US Patent `USD10130149B1` & EU Patented). Explore the complete [airtight zipper lineup](https://szip-zipper.com/products/) for marine, drysuit, and containment OEM programs.
 
-Designed for product engineers, technical textile designers, and B2B OEM sourcing teams evaluating factory-direct alternatives to **TIZIP** (`MasterSeal`, `SuperSeal`, `WaterSeal`, `RingSeal`), **YKK** (`PROSEAL®`, `AQUASEAL®`, `AquaGuard®`), **BDM**, **Dynat**, and **TRU® Zip**.
+Designed for product engineers, technical textile designers, and B2B OEM sourcing teams evaluating [waterproof zippers](https://szip-zipper.com/) and [airtight zippers](https://szip-zipper.com/products/) as factory-direct alternatives to **TIZIP** (`MasterSeal`, `SuperSeal`, `WaterSeal`, `RingSeal`), **YKK** (`PROSEAL®`, `AQUASEAL®`, `AquaGuard®`), **BDM**, **Dynat**, and **TRU® Zip**.
 
 ---
 
